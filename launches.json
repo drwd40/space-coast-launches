@@ -1,37 +1,6 @@
 {
-  "timestamp": "2026-11-30T15:47:21.555Z",
+  "timestamp": "2026-11-30T15:54:20.261Z",
   "launches": [
-    {
-      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-      "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-      "net": "2026-11-29T15:47:23Z",
-      "net_precision": "SEC",
-      "window_start": "2026-11-29T15:47:23Z",
-      "window_end": "2026-11-29T15:47:23Z",
-      "provider": "SpaceX",
-      "vehicle": "Falcon 9 Block 5",
-      "orbit": "Low Earth Orbit",
-      "orbit_abbrev": "LEO",
-      "probability": 75,
-      "status": "Launch Successful",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "pad": "Space Launch Complex 40",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "trajectory_direction": "Northeast",
-      "agency_launches_this_year": 131,
-      "boosters": [
-        {
-          "core": "B1096",
-          "flight": 9,
-          "landing_attempt": true,
-          "landing_success": true,
-          "landing_type": "RTLS",
-          "landing_location": "Landing Zone 40",
-          "droneship": "LZ-40",
-          "description": "The Falcon 9 first stage B1096 has landed back at the launch site after its 9th flight."
-        }
-      ]
-    },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "name": "Falcon 9 Block 5 | CHORUS",
@@ -244,6 +213,57 @@
       "trajectory_direction": null,
       "agency_launches_this_year": 152,
       "boosters": []
+    },
+    {
+      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+      "name": "Falcon Heavy | Griffin Mission One",
+      "net": "2027-01-06T00:00:00Z",
+      "net_precision": "DAY",
+      "window_start": "2027-01-06T00:00:00Z",
+      "window_end": "2027-01-06T00:00:00Z",
+      "provider": "SpaceX",
+      "vehicle": "Falcon Heavy",
+      "orbit": "Lunar Orbit",
+      "orbit_abbrev": "LO",
+      "probability": null,
+      "status": "To Be Determined",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
+      "pad": "Launch Complex 39A",
+      "location": "Kennedy Space Center, FL, USA",
+      "trajectory_direction": "Northeast",
+      "agency_launches_this_year": 1,
+      "boosters": [
+        {
+          "core": "Unknown FH",
+          "flight": null,
+          "landing_attempt": true,
+          "landing_success": null,
+          "landing_type": "ASDS",
+          "landing_location": "Unknown",
+          "droneship": "N/A",
+          "description": "The center core will attempt to land on an ASDS after launch."
+        },
+        {
+          "core": "Unknown FH",
+          "flight": null,
+          "landing_attempt": true,
+          "landing_success": null,
+          "landing_type": "RTLS",
+          "landing_location": "Unknown",
+          "droneship": "N/A",
+          "description": "the sidebooster will attempt to land at the launch site after launch."
+        },
+        {
+          "core": "Unknown FH",
+          "flight": null,
+          "landing_attempt": true,
+          "landing_success": null,
+          "landing_type": "RTLS",
+          "landing_location": "Unknown",
+          "droneship": "N/A",
+          "description": "the sidebooster will attempt to land at the launch site after launch."
+        }
+      ]
     }
   ]
 }
