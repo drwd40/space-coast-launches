@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T18:58:28.953Z",
+  "timestamp": "2026-12-04T19:09:52.255Z",
   "launches": [
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -13,7 +13,7 @@
       "orbit": "Low Earth Orbit",
       "orbit_abbrev": "LEO",
       "probability": 85,
-      "status": "Launch in Flight",
+      "status": "Launch Successful",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA",
@@ -22,7 +22,7 @@
       "boosters": [
         {
           "core": "B1090",
-          "flight": 14,
+          "flight": 15,
           "landing_attempt": true,
           "landing_success": true,
           "landing_type": "RTLS",
