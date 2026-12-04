@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T12:55:52.255Z",
+  "timestamp": "2026-12-04T13:08:47.830Z",
   "launches": [
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -24,11 +24,11 @@
           "core": "B1090",
           "flight": 14,
           "landing_attempt": true,
-          "landing_success": null,
+          "landing_success": true,
           "landing_type": "RTLS",
           "landing_location": "Landing Zone 40",
           "droneship": "LZ-40",
-          "description": "The Falcon 9 first stage B1090 will land back at the launch site after its 15th flight."
+          "description": "The Falcon 9 first stage B1090 has landed back at the launch site after its 15th flight."
         }
       ]
     },
