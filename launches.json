@@ -1,6 +1,37 @@
 {
-  "timestamp": "2026-12-09T19:41:41.059Z",
+  "timestamp": "2026-12-09T19:49:27.618Z",
   "launches": [
+    {
+      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+      "net": "2026-12-19T08:53:00Z",
+      "net_precision": "MIN",
+      "window_start": "2026-12-19T08:53:00Z",
+      "window_end": "2026-12-19T11:18:00Z",
+      "provider": "SpaceX",
+      "vehicle": "Falcon 9 Block 5",
+      "orbit": "Low Earth Orbit",
+      "orbit_abbrev": "LEO",
+      "probability": null,
+      "status": "Go for Launch",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "pad": "Space Launch Complex 40",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "trajectory_direction": null,
+      "agency_launches_this_year": 140,
+      "boosters": [
+        {
+          "core": "B1080",
+          "flight": 29,
+          "landing_attempt": true,
+          "landing_success": null,
+          "landing_type": "ASDS",
+          "landing_location": "A Shortfall of Gravitas",
+          "droneship": "ASOG",
+          "description": "The Falcon 9 1st stage B1080 will land on ASDS ASOG after its 30th flight."
+        }
+      ]
+    },
     {
       "id": "e61d353c-db55-4a57-8184-0fab187231e6",
       "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
@@ -29,37 +60,6 @@
           "landing_location": "A Shortfall of Gravitas",
           "droneship": "ASOG",
           "description": "The Falcon 9 first stage will land on ASDS ASOG after its flight."
-        }
-      ]
-    },
-    {
-      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "net": "2026-12-31T00:00:00Z",
-      "net_precision": "M",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "provider": "SpaceX",
-      "vehicle": "Falcon 9 Block 5",
-      "orbit": "Low Earth Orbit",
-      "orbit_abbrev": "LEO",
-      "probability": null,
-      "status": "To Be Determined",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "pad": "Unknown Pad",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "trajectory_direction": null,
-      "agency_launches_this_year": 150,
-      "boosters": [
-        {
-          "core": "B1080",
-          "flight": 29,
-          "landing_attempt": true,
-          "landing_success": null,
-          "landing_type": "ASDS",
-          "landing_location": "A Shortfall of Gravitas",
-          "droneship": "ASOG",
-          "description": "The Falcon 9 1st stage B1080 will land on ASDS ASOG after its 30th flight."
         }
       ]
     },
