@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T14:57:18.092Z",
+  "timestamp": "2026-12-10T15:12:33.730Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -18,7 +18,7 @@
       "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA",
       "trajectory_direction": null,
-      "agency_launches_this_year": 140,
+      "agency_launches_this_year": 139,
       "boosters": [
         {
           "core": "B1080",
