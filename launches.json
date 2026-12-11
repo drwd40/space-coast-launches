@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T18:17:47.507Z",
+  "timestamp": "2026-12-11T18:31:51.596Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -102,6 +102,37 @@
       "trajectory_direction": null,
       "agency_launches_this_year": 1,
       "boosters": []
+    },
+    {
+      "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+      "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+      "net": "2027-01-31T00:00:00Z",
+      "net_precision": "M",
+      "window_start": "2027-01-31T00:00:00Z",
+      "window_end": "2027-01-31T00:00:00Z",
+      "provider": "SpaceX",
+      "vehicle": "Starship V3",
+      "orbit": "Low Earth Orbit",
+      "orbit_abbrev": "LEO",
+      "probability": null,
+      "status": "To Be Determined",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
+      "pad": "Launch Complex 39A Starship Pad",
+      "location": "Kennedy Space Center, FL, USA",
+      "trajectory_direction": null,
+      "agency_launches_this_year": 16,
+      "boosters": [
+        {
+          "core": "Booster 24",
+          "flight": null,
+          "landing_attempt": null,
+          "landing_success": null,
+          "landing_type": null,
+          "landing_location": null,
+          "droneship": null,
+          "description": null
+        }
+      ]
     },
     {
       "id": "de3d5d91-f115-4a86-b923-203a91a08735",
@@ -255,37 +286,6 @@
       "trajectory_direction": null,
       "agency_launches_this_year": 5,
       "boosters": []
-    },
-    {
-      "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
-      "name": "Falcon 9 Block 5 | SICRAL 3A",
-      "net": "2027-02-28T00:00:00Z",
-      "net_precision": "M",
-      "window_start": "2027-02-28T00:00:00Z",
-      "window_end": "2027-02-28T00:00:00Z",
-      "provider": "SpaceX",
-      "vehicle": "Falcon 9 Block 5",
-      "orbit": "Geostationary Transfer Orbit",
-      "orbit_abbrev": "GTO",
-      "probability": null,
-      "status": "To Be Determined",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "pad": "Unknown Pad",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "trajectory_direction": "East",
-      "agency_launches_this_year": 8,
-      "boosters": [
-        {
-          "core": "Unknown F9",
-          "flight": null,
-          "landing_attempt": null,
-          "landing_success": null,
-          "landing_type": null,
-          "landing_location": null,
-          "droneship": null,
-          "description": null
-        }
-      ]
     }
   ]
 }
