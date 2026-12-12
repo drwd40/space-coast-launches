@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T14:32:26.129Z",
+  "timestamp": "2026-12-12T14:39:32.413Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -213,7 +213,7 @@
       "pad": "Launch Complex 39A",
       "location": "Kennedy Space Center, FL, USA",
       "trajectory_direction": "Northeast",
-      "agency_launches_this_year": 5,
+      "agency_launches_this_year": 6,
       "boosters": [
         {
           "core": "Unknown FH",
@@ -264,7 +264,7 @@
       "pad": "Unknown Pad",
       "location": "Cape Canaveral SFS, FL, USA",
       "trajectory_direction": null,
-      "agency_launches_this_year": 5,
+      "agency_launches_this_year": 6,
       "boosters": []
     },
     {
