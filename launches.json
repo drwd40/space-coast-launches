@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T18:19:34.775Z",
+  "timestamp": "2026-12-15T18:35:06.724Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -136,7 +136,7 @@
     },
     {
       "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
-      "name": "New Glenn | Blue Ring-1",
+      "name": "New Glenn | Raven-1",
       "net": "2027-01-31T00:00:00Z",
       "net_precision": "M",
       "window_start": "2027-01-31T00:00:00Z",
