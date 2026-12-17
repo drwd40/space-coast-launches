@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T18:19:49.114Z",
+  "timestamp": "2026-12-17T18:27:22.759Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -86,16 +86,16 @@
     {
       "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
       "name": "Atlas V N22 | Starliner-1",
-      "net": "2027-01-14T00:00:00Z",
-      "net_precision": "DAY",
-      "window_start": "2027-01-14T00:00:00Z",
-      "window_end": "2027-01-14T00:00:00Z",
+      "net": "2027-01-19T19:35:00Z",
+      "net_precision": "MIN",
+      "window_start": "2027-01-19T19:35:00Z",
+      "window_end": "2027-01-19T19:35:00Z",
       "provider": "United Launch Alliance",
       "vehicle": "Atlas V N22",
       "orbit": "Low Earth Orbit",
       "orbit_abbrev": "LEO",
       "probability": null,
-      "status": "To Be Determined",
+      "status": "To Be Confirmed",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_n22_image_20210813082339.jpeg",
       "pad": "Space Launch Complex 41",
       "location": "Cape Canaveral SFS, FL, USA",
