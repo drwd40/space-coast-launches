@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T11:13:16.898Z",
+  "timestamp": "2026-12-19T11:20:40.388Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -12,8 +12,8 @@
       "vehicle": "Falcon 9 Block 5",
       "orbit": "Low Earth Orbit",
       "orbit_abbrev": "LEO",
-      "probability": 55,
-      "status": "Go for Launch",
+      "probability": 70,
+      "status": "Launch in Flight",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA",
