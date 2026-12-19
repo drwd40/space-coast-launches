@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-19T08:37:25.447Z",
+  "timestamp": "2026-12-19T08:44:30.016Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "net": "2026-12-19T09:19:00Z",
+      "net": "2026-12-19T10:52:00Z",
       "net_precision": "MIN",
       "window_start": "2026-12-19T08:54:00Z",
       "window_end": "2026-12-19T11:18:00Z",
