@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T14:39:04.281Z",
+  "timestamp": "2026-12-20T14:46:42.372Z",
   "launches": [
     {
       "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
@@ -38,7 +38,7 @@
       "pad": "Launch Complex 39A Starship Pad",
       "location": "Kennedy Space Center, FL, USA",
       "trajectory_direction": null,
-      "agency_launches_this_year": 7,
+      "agency_launches_this_year": 8,
       "boosters": [
         {
           "core": "Booster 24",
