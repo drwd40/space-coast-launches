@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T11:37:36.337Z",
+  "timestamp": "2026-12-26T11:44:48.673Z",
   "launches": [
     {
       "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
@@ -80,57 +80,6 @@
       "trajectory_direction": null,
       "agency_launches_this_year": 9,
       "boosters": []
-    },
-    {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "name": "Falcon Heavy | Griffin Mission One",
-      "net": "2027-01-31T00:00:00Z",
-      "net_precision": "M",
-      "window_start": "2027-01-31T00:00:00Z",
-      "window_end": "2027-01-31T00:00:00Z",
-      "provider": "SpaceX",
-      "vehicle": "Falcon Heavy",
-      "orbit": "Lunar Orbit",
-      "orbit_abbrev": "LO",
-      "probability": null,
-      "status": "To Be Determined",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
-      "pad": "Launch Complex 39A",
-      "location": "Kennedy Space Center, FL, USA",
-      "trajectory_direction": "Northeast",
-      "agency_launches_this_year": 9,
-      "boosters": [
-        {
-          "core": "Unknown FH",
-          "flight": null,
-          "landing_attempt": true,
-          "landing_success": null,
-          "landing_type": "ASDS",
-          "landing_location": "Unknown",
-          "droneship": "N/A",
-          "description": "The center core will attempt to land on an ASDS after launch."
-        },
-        {
-          "core": "Unknown FH",
-          "flight": null,
-          "landing_attempt": true,
-          "landing_success": null,
-          "landing_type": "RTLS",
-          "landing_location": "Unknown",
-          "droneship": "N/A",
-          "description": "the sidebooster will attempt to land at the launch site after launch."
-        },
-        {
-          "core": "Unknown FH",
-          "flight": null,
-          "landing_attempt": true,
-          "landing_success": null,
-          "landing_type": "RTLS",
-          "landing_location": "Unknown",
-          "droneship": "N/A",
-          "description": "the sidebooster will attempt to land at the launch site after launch."
-        }
-      ]
     },
     {
       "id": "de3d5d91-f115-4a86-b923-203a91a08735",
@@ -253,6 +202,57 @@
           "landing_location": null,
           "droneship": null,
           "description": null
+        }
+      ]
+    },
+    {
+      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+      "name": "Falcon Heavy | Griffin Mission One",
+      "net": "2027-02-28T00:00:00Z",
+      "net_precision": "M",
+      "window_start": "2027-02-28T00:00:00Z",
+      "window_end": "2027-02-28T00:00:00Z",
+      "provider": "SpaceX",
+      "vehicle": "Falcon Heavy",
+      "orbit": "Lunar Orbit",
+      "orbit_abbrev": "LO",
+      "probability": null,
+      "status": "To Be Determined",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
+      "pad": "Launch Complex 39A",
+      "location": "Kennedy Space Center, FL, USA",
+      "trajectory_direction": "Northeast",
+      "agency_launches_this_year": 12,
+      "boosters": [
+        {
+          "core": "Unknown FH",
+          "flight": null,
+          "landing_attempt": true,
+          "landing_success": null,
+          "landing_type": "ASDS",
+          "landing_location": "Unknown",
+          "droneship": "N/A",
+          "description": "The center core will attempt to land on an ASDS after launch."
+        },
+        {
+          "core": "Unknown FH",
+          "flight": null,
+          "landing_attempt": true,
+          "landing_success": null,
+          "landing_type": "RTLS",
+          "landing_location": "Unknown",
+          "droneship": "N/A",
+          "description": "the sidebooster will attempt to land at the launch site after launch."
+        },
+        {
+          "core": "Unknown FH",
+          "flight": null,
+          "landing_attempt": true,
+          "landing_success": null,
+          "landing_type": "RTLS",
+          "landing_location": "Unknown",
+          "droneship": "N/A",
+          "description": "the sidebooster will attempt to land at the launch site after launch."
         }
       ]
     },
