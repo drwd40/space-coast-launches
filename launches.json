@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T17:40:43.161Z",
+  "timestamp": "2026-12-26T17:47:53.425Z",
   "launches": [
     {
       "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
@@ -62,37 +62,6 @@
       "boosters": []
     },
     {
-      "id": "de3d5d91-f115-4a86-b923-203a91a08735",
-      "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
-      "net": "2027-01-31T00:00:00Z",
-      "net_precision": "M",
-      "window_start": "2027-01-31T00:00:00Z",
-      "window_end": "2027-01-31T00:00:00Z",
-      "provider": "SpaceX",
-      "vehicle": "Falcon 9 Block 5",
-      "orbit": "Low Earth Orbit",
-      "orbit_abbrev": "LEO",
-      "probability": null,
-      "status": "To Be Determined",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20210525170218.jpeg",
-      "pad": "Space Launch Complex 40",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "trajectory_direction": "Northeast",
-      "agency_launches_this_year": 8,
-      "boosters": [
-        {
-          "core": "Unknown F9",
-          "flight": null,
-          "landing_attempt": true,
-          "landing_success": null,
-          "landing_type": "RTLS",
-          "landing_location": "Landing Zone 40",
-          "droneship": "LZ-40",
-          "description": "The Falcon 9 first stage will land back at the launch site after this flight."
-        }
-      ]
-    },
-    {
       "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
       "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
       "net": "2027-01-31T00:00:00Z",
@@ -140,7 +109,7 @@
       "pad": "Unknown Pad",
       "location": "Cape Canaveral SFS, FL, USA",
       "trajectory_direction": "East",
-      "agency_launches_this_year": 9,
+      "agency_launches_this_year": 8,
       "boosters": [
         {
           "core": "Unknown F9",
@@ -202,7 +171,7 @@
       "pad": "Launch Complex 39A",
       "location": "Kennedy Space Center, FL, USA",
       "trajectory_direction": "Northeast",
-      "agency_launches_this_year": 9,
+      "agency_launches_this_year": 8,
       "boosters": [
         {
           "core": "Unknown FH",
@@ -253,7 +222,7 @@
       "pad": "Unknown Pad",
       "location": "Cape Canaveral SFS, FL, USA",
       "trajectory_direction": null,
-      "agency_launches_this_year": 16,
+      "agency_launches_this_year": 15,
       "boosters": [
         {
           "core": "Unknown F9",
@@ -284,7 +253,7 @@
       "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA",
       "trajectory_direction": null,
-      "agency_launches_this_year": 16,
+      "agency_launches_this_year": 15,
       "boosters": [
         {
           "core": "Unknown F9",
@@ -297,6 +266,26 @@
           "description": "The Falcon 9 first stage will land on ASDS ASOG after its flight."
         }
       ]
+    },
+    {
+      "id": "260a062e-ddff-410f-a17a-cc3241a5df47",
+      "name": "Nova | AstroForge Autonomy-1 (Demo Flight)",
+      "net": "2027-03-31T00:00:00Z",
+      "net_precision": "Q1",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "provider": "Stoke Space",
+      "vehicle": "Nova",
+      "orbit": "Low Earth Orbit",
+      "orbit_abbrev": "LEO",
+      "probability": null,
+      "status": "To Be Determined",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/stoke_space_nov_image_20251115203820.jpeg",
+      "pad": "Space Launch Complex 14",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "trajectory_direction": null,
+      "agency_launches_this_year": 1,
+      "boosters": []
     }
   ]
 }
