@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T19:38:22.196Z",
+  "timestamp": "2026-12-29T19:45:29.628Z",
   "launches": [
     {
       "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
@@ -13,7 +13,7 @@
       "orbit": "Low Earth Orbit",
       "orbit_abbrev": "LEO",
       "probability": null,
-      "status": "To Be Confirmed",
+      "status": "Go for Launch",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_n22_image_20210813082339.jpeg",
       "pad": "Space Launch Complex 41",
       "location": "Cape Canaveral SFS, FL, USA",
