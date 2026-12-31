@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-31T17:53:43.622Z",
+  "timestamp": "2026-12-31T18:01:01.222Z",
   "launches": [
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-      "net": "2027-01-07T23:49:00Z",
+      "net": "2027-01-07T23:59:00Z",
       "net_precision": "MIN",
-      "window_start": "2027-01-07T23:49:00Z",
-      "window_end": "2027-01-08T03:06:00Z",
+      "window_start": "2027-01-07T23:59:00Z",
+      "window_end": "2027-01-08T04:10:00Z",
       "provider": "SpaceX",
       "vehicle": "Falcon 9 Block 5",
       "orbit": "Low Earth Orbit",
       "orbit_abbrev": "LEO",
       "probability": null,
-      "status": "To Be Confirmed",
+      "status": "Go for Launch",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA",
@@ -21,14 +21,14 @@
       "agency_launches_this_year": 1,
       "boosters": [
         {
-          "core": "Unknown F9",
-          "flight": null,
+          "core": "B1080",
+          "flight": 30,
           "landing_attempt": true,
           "landing_success": null,
           "landing_type": "ASDS",
           "landing_location": "A Shortfall of Gravitas",
           "droneship": "ASOG",
-          "description": "The Falcon 9 1st stage will land on ASDS ASOG after its flight."
+          "description": "The Falcon 9 1st stage B1080 will land on ASDS ASOG after its 31st flight."
         }
       ]
     },
