@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T13:57:39.961Z",
+  "timestamp": "2026-12-31T14:11:06.154Z",
   "launches": [
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -69,7 +69,7 @@
       "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA",
       "trajectory_direction": null,
-      "agency_launches_this_year": 7,
+      "agency_launches_this_year": 8,
       "boosters": []
     },
     {
@@ -120,7 +120,7 @@
       "pad": "Unknown Pad",
       "location": "Cape Canaveral SFS, FL, USA",
       "trajectory_direction": "East",
-      "agency_launches_this_year": 10,
+      "agency_launches_this_year": 11,
       "boosters": [
         {
           "core": "Unknown F9",
@@ -233,7 +233,7 @@
       "pad": "Unknown Pad",
       "location": "Cape Canaveral SFS, FL, USA",
       "trajectory_direction": null,
-      "agency_launches_this_year": 17,
+      "agency_launches_this_year": 18,
       "boosters": [
         {
           "core": "Unknown F9",
@@ -264,7 +264,7 @@
       "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA",
       "trajectory_direction": null,
-      "agency_launches_this_year": 17,
+      "agency_launches_this_year": 18,
       "boosters": [
         {
           "core": "Unknown F9",
